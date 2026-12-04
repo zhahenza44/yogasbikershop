@@ -15,3 +15,6 @@ GOLDRUNWAY/
 # Berkas lokal
 .DS_Store
 Thumbs.db
+
+# Wrangler lokal
+.wrangler/

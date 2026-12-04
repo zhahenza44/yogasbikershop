@@ -1,0 +1,17 @@
+node_modules/
+dist/
+admin-dist/
+tests/__pycache__/
+__pycache__/
+*.pyc
+.netlify/
+.taste-skill/
+
+# Berkas sumber besar yang tidak ikut deploy
+*.pdf
+*.zip
+GOLDRUNWAY/
+
+# Berkas lokal
+.DS_Store
+Thumbs.db

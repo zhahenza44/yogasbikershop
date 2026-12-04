@@ -1,0 +1,10 @@
+{
+  "name": "yogasbikershop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Situs Yogas Bikershop dengan admin Decap CMS",
+  "scripts": {
+    "build": "node scripts/build-site.js",
+    "build:admin": "node scripts/build-admin.js"
+  }
+}

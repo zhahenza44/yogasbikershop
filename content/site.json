@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "name": "YOGAS BIKERSHOP",
+    "tagline": "OFFICIAL STORE",
+    "footerTagline_id": "Aksesoris motor harian, touring & adventure.",
+    "footerTagline_en": "Motorcycle gear for daily, touring & adventure."
+  },
+  "links": {
+    "whatsapp": "https://wa.me/6285777999060",
+    "whatsappNumber": "085 777 999 060",
+    "shopee": "https://shopee.co.id/yogasbikershop/",
+    "tokopedia": "https://tk.tokopedia.com/ZSsNvRHLd/",
+    "instagram": "https://www.instagram.com/yogas_bikershop/",
+    "tiktok": "https://www.tiktok.com/@yogasbikershop/",
+    "instagramHandle": "@yogas_bikershop",
+    "tiktokHandle": "@yogasbikershop",
+    "shopeeLabel": "shopee.co.id/yogasbikershop",
+    "tokopediaLabel": "tk.tokopedia.com/ZSsNvRHLd"
+  },
+  "hero": {
+    "kicker_id": "AKSESORIS MOTOR",
+    "kicker_en": "MOTORCYCLE GEAR",
+    "title1_id": "SIAP BERKENDARA.",
+    "title1_en": "READY TO RIDE.",
+    "title2_id": "SIAP ADVENTURE.",
+    "title2_en": "READY FOR ADVENTURE.",
+    "lead_id": "Perlengkapan motor fungsional untuk harian, touring, sampai adventure. Desain tangguh, material tahan cuaca, siap menemani setiap perjalanan.",
+    "lead_en": "Functional motorcycle gear for daily rides, touring, and adventure. Tough design, weather-ready materials, built for every journey.",
+    "image": "https://images.pexels.com/photos/32558105/pexels-photo-32558105.jpeg?auto=compress&cs=tinysrgb&w=900&h=1200&fit=crop",
+    "alt_id": "Pengendara BMW GS adventure di jalan pegunungan",
+    "alt_en": "Rider on a BMW GS adventure bike on a mountain road"
+  }
+}

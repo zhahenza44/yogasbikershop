@@ -1,0 +1,1239 @@
+{
+  "items": [
+    {
+      "id": "g1",
+      "name": "Gold Runway GR-G1",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 160W (80W/lampu), 17.600 lumen, IP68, aluminium 6053-T5. Mode RLC4-2: lampu jauh kuning/putih. Garansi 1 tahun.",
+      "description_en": "160W motorcycle pod light (80W/light), 17,600 lumens, IP68, 6053-T5 aluminum. RLC4-2 modes: yellow/white high beam. 1-year warranty.",
+      "specs": [
+        "160W",
+        "17.600 LM",
+        "IP68"
+      ],
+      "price": "Rp 3.100.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-G1/gambar1.1.jpg",
+          "alt": "Gold Runway GR-G1 - foto 1",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "assets/Gold Runway GR-G1/gambar1.2.jpg",
+          "alt": "Gold Runway GR-G1 - foto 2",
+          "width": null,
+          "height": null
+        }
+      ],
+      "waKey": "g1",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-G1.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-G1.",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "id": "g2",
+      "name": "Gold Runway GR-X1-2",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 84W (42W/lampu), 8.820 lumen, IP68, aluminium 6053-T5. Mode RLC3: kecerahan 5–100%, bergantian/strobo. Garansi 1 tahun.",
+      "description_en": "84W motorcycle pod light (42W/light), 8,820 lumens, IP68, 6053-T5 aluminum. RLC3 modes: 5–100% dimming, alternating/strobe. 1-year warranty.",
+      "specs": [
+        "84W",
+        "8.820 LM",
+        "IP68"
+      ],
+      "price": "Rp 4.650.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-X1-2/images1.jpg",
+          "alt": "Gold Runway GR-X1-2 - foto 1",
+          "width": 447,
+          "height": 447
+        },
+        {
+          "src": "assets/Gold Runway GR-X1-2/image2.png",
+          "alt": "Gold Runway GR-X1-2 - foto 2",
+          "width": 599,
+          "height": 599
+        }
+      ],
+      "waKey": "g2",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-X1-2.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-X1-2.",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "id": "g3",
+      "name": "Gold Runway GR-X3",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 76W (38W/lampu), 7.980 lumen, IP68, aluminium 6053-T5. Mode RLC4: 20/60/100%, tombol lewat 100%. Garansi 1 tahun.",
+      "description_en": "76W motorcycle pod light (38W/light), 7,980 lumens, IP68, 6053-T5 aluminum. RLC4 modes: 20/60/100%, pass 100%. 1-year warranty.",
+      "specs": [
+        "76W",
+        "7.980 LM",
+        "IP68"
+      ],
+      "price": "Rp 3.650.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-X3/images3.jpg",
+          "alt": "Gold Runway GR-X3 - foto 1",
+          "width": 415,
+          "height": 739
+        },
+        {
+          "src": "assets/Gold Runway GR-X3/image2.png",
+          "alt": "Gold Runway GR-X3 - foto 2",
+          "width": 599,
+          "height": 599
+        }
+      ],
+      "waKey": "g3",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-X3.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-X3.",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "id": "g4",
+      "name": "Gold Runway GR-X4 Combo",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 110W (55W/lampu), 11.550 lumen, IP68, aluminium 6053-T5. Mode RLC4: 20/60/100%, tombol lewat 100%. Garansi 1 tahun.",
+      "description_en": "110W motorcycle pod light (55W/light), 11,550 lumens, IP68, 6053-T5 aluminum. RLC4 modes: 20/60/100%, pass 100%. 1-year warranty.",
+      "specs": [
+        "110W",
+        "11.550 LM",
+        "IP68"
+      ],
+      "price": "Rp 5.050.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-X4 Combo/image1.jpg",
+          "alt": "Gold Runway GR-X4 Combo - foto 1",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "waKey": "g4",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-X4 Combo.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-X4 Combo.",
+      "order": 4,
+      "visible": true
+    },
+    {
+      "id": "g5",
+      "name": "Gold Runway GR-X5 PRO Combo",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 150W (75W/lampu), 15.750 lumen, IP68, aluminium CNC 6063. Mode RLC3: kecerahan 5–100%, bergantian/strobo. Garansi 1 tahun.",
+      "description_en": "150W motorcycle pod light (75W/light), 15,750 lumens, IP68, CNC 6063 aluminum. RLC3 modes: 5–100% dimming, alternating/strobe. 1-year warranty.",
+      "specs": [
+        "150W",
+        "15.750 LM",
+        "IP68"
+      ],
+      "price": "Rp 6.950.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-X5 PRO Combo/images1.jpg",
+          "alt": "Gold Runway GR-X5 PRO Combo - foto 1",
+          "width": 399,
+          "height": 501
+        },
+        {
+          "src": "assets/Gold Runway GR-X5 PRO Combo/image2.webp",
+          "alt": "Gold Runway GR-X5 PRO Combo - foto 2",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "waKey": "g5",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-X5 PRO Combo.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-X5 PRO Combo.",
+      "order": 5,
+      "visible": true
+    },
+    {
+      "id": "g6",
+      "name": "Gold Runway GR-X7 PRO Combo",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu pod motor 100W (50W/lampu), 11.000 lumen, IP68, aluminum alloy. Mode RLC3: kecerahan 5–100%, bergantian/strobo. Garansi 1 tahun.",
+      "description_en": "100W motorcycle pod light (50W/light), 11,000 lumens, IP68, aluminum alloy. RLC3 modes: 5–100% dimming, alternating/strobe. 1-year warranty.",
+      "specs": [
+        "100W",
+        "11.000 LM",
+        "IP68"
+      ],
+      "price": "Rp 7.750.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-X7 PRO Combo/images2.jpg",
+          "alt": "Gold Runway GR-X7 PRO Combo - foto 1",
+          "width": 448,
+          "height": 446
+        },
+        {
+          "src": "assets/Gold Runway GR-X7 PRO Combo/images1.jpg",
+          "alt": "Gold Runway GR-X7 PRO Combo - foto 2",
+          "width": 225,
+          "height": 225
+        }
+      ],
+      "waKey": "g6",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-X7 PRO Combo.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-X7 PRO Combo.",
+      "order": 6,
+      "visible": true
+    },
+    {
+      "id": "g7",
+      "name": "Gold Runway GR-F5",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu tembak 170W (85W/lampu), 17.850 lumen, IP68, aluminium CNC 6063. Mode RLC4: passing 100%, mode 20/60/100%. Garansi 1 tahun.",
+      "description_en": "170W auxiliary light (85W/light), 17,850 lumens, IP68, CNC 6063 aluminum. RLC4: passing 100%, modes 20/60/100%. 1-year warranty.",
+      "specs": [
+        "170W",
+        "17.850 LM",
+        "IP68"
+      ],
+      "price": "Rp 4.925.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-F5/image1.webp",
+          "alt": "Gold Runway GR-F5 - foto 1",
+          "width": 416,
+          "height": 386
+        },
+        {
+          "src": "assets/Gold Runway GR-F5/images2.jpg",
+          "alt": "Gold Runway GR-F5 - foto 2",
+          "width": 236,
+          "height": 213
+        }
+      ],
+      "waKey": "g7",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-F5.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-F5.",
+      "order": 7,
+      "visible": true
+    },
+    {
+      "id": "g8",
+      "name": "Gold Runway GR-F7",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "GOLD RUNWAY",
+      "description_id": "Lampu tembak 140W, 14.700 lumen, IP68, aluminum alloy. Mode RLC4: passing 100%, mode 20/60/100%. Garansi 1 tahun.",
+      "description_en": "140W auxiliary light, 14,700 lumens, IP68, aluminum alloy. RLC4: passing 100%, modes 20/60/100%. 1-year warranty.",
+      "specs": [
+        "140W",
+        "14.700 LM",
+        "IP68"
+      ],
+      "price": "Rp 5.450.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Gold Runway GR-F7/images2.jpg",
+          "alt": "Gold Runway GR-F7 - foto 1",
+          "width": 399,
+          "height": 501
+        },
+        {
+          "src": "assets/Gold Runway GR-F7/image1.jpg",
+          "alt": "Gold Runway GR-F7 - foto 2",
+          "width": 808,
+          "height": 1077
+        }
+      ],
+      "waKey": "g8",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya produk Gold Runway GR-F7.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Gold Runway GR-F7.",
+      "order": 8,
+      "visible": true
+    },
+    {
+      "id": "omdxtop",
+      "name": "Dura X Top Box",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Top Box",
+      "badge": "OMEGAMOTO",
+      "description_id": "Top box aluminium 2mm, waterproof, quick release 5 detik, Uni-Key. Tersedia 30L/40L/50L. Free backrest & internal LED light.",
+      "description_en": "2mm aluminum top box, waterproof, 5-second quick release, Uni-Key. Available in 30L/40L/50L. Free backrest & internal LED light.",
+      "specs": [
+        "30-50L",
+        "ALU 2MM",
+        "WATERPROOF"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "30L",
+          "value": "Rp 2.150.000"
+        },
+        {
+          "label": "40L",
+          "value": "Rp 2.250.000"
+        },
+        {
+          "label": "50L",
+          "value": "Rp 2.400.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura X Top Box/image4.png",
+          "alt": "Omegamoto Dura X Top Box - foto 1",
+          "width": 535,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Top Box/image5.png",
+          "alt": "Omegamoto Dura X Top Box - foto 2",
+          "width": 535,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Top Box/image6.png",
+          "alt": "Omegamoto Dura X Top Box - foto 3",
+          "width": 535,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Top Box/image1.png",
+          "alt": "Omegamoto Dura X Top Box - foto 4",
+          "width": 536,
+          "height": 534
+        },
+        {
+          "src": "assets/Dura X Top Box/image2.png",
+          "alt": "Omegamoto Dura X Top Box - foto 5",
+          "width": 535,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Top Box/image3.png",
+          "alt": "Omegamoto Dura X Top Box - foto 6",
+          "width": 535,
+          "height": 535
+        }
+      ],
+      "waKey": "omdxtop",
+      "waMessage_id": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura X Top Box (30L/40L/50L).",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura X Top Box.",
+      "order": 9,
+      "visible": true
+    },
+    {
+      "id": "omdxside",
+      "name": "Dura X Side Box",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Side Box",
+      "badge": "OMEGAMOTO",
+      "description_id": "Side box aluminium 2mm, waterproof, quick release 5 detik, Anti Collision System, Uni-Key. 35L, free internal LED light.",
+      "description_en": "2mm aluminum side box, waterproof, 5-second quick release, Anti Collision System, Uni-Key. 35L, free internal LED light.",
+      "specs": [
+        "35L",
+        "ACS",
+        "WATERPROOF"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "35L",
+          "value": "Rp 5.350.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura X Side Box/image1.webp",
+          "alt": "Omegamoto Dura X Side Box - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura X Side Box/image2.webp",
+          "alt": "Omegamoto Dura X Side Box - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura X Side Box/image3.webp",
+          "alt": "Omegamoto Dura X Side Box - foto 3",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura X Side Box/image4.webp",
+          "alt": "Omegamoto Dura X Side Box - foto 4",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omdxside",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Dura X Side Box.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura X Side Box.",
+      "order": 10,
+      "visible": true
+    },
+    {
+      "id": "omdptop",
+      "name": "Dura Pro Top Box",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Top Box",
+      "badge": "OMEGAMOTO",
+      "description_id": "Top box aluminium 2mm, waterproof, quick release 5 detik, Uni-Key. Tersedia 30L/40L. Free backrest & internal LED light.",
+      "description_en": "2mm aluminum top box, waterproof, 5-second quick release, Uni-Key. Available in 30L/40L. Free backrest & internal LED light.",
+      "specs": [
+        "30-40L",
+        "ALU 2MM",
+        "UNI-KEY"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "30L",
+          "value": "Rp 2.350.000"
+        },
+        {
+          "label": "40L",
+          "value": "Rp 2.450.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura Pro Top Box/image1.png",
+          "alt": "Omegamoto Dura Pro Top Box - foto 1",
+          "width": 534,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura Pro Top Box/image2.png",
+          "alt": "Omegamoto Dura Pro Top Box - foto 2",
+          "width": 536,
+          "height": 537
+        },
+        {
+          "src": "assets/Dura Pro Top Box/image3.png",
+          "alt": "Omegamoto Dura Pro Top Box - foto 3",
+          "width": 536,
+          "height": 537
+        },
+        {
+          "src": "assets/Dura Pro Top Box/image4.png",
+          "alt": "Omegamoto Dura Pro Top Box - foto 4",
+          "width": 536,
+          "height": 537
+        }
+      ],
+      "waKey": "omdptop",
+      "waMessage_id": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura Pro Top Box (30L/40L).",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura Pro Top Box.",
+      "order": 11,
+      "visible": true
+    },
+    {
+      "id": "omex2",
+      "name": "Enduro Xplore II",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Enduro",
+      "badge": "OMEGAMOTO",
+      "description_id": "Box 6061 aluminium 2mm, double waterproof sealed, ACS, MOLLE panel, Uni-Key. Top box 38L & side box cutoff 40L.",
+      "description_en": "6061 2mm aluminum box, double waterproof sealed, ACS, MOLLE panel, Uni-Key. 38L top box & 40L cutoff side box.",
+      "specs": [
+        "38L/40L",
+        "MOLLE",
+        "ACS"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "Top Box 38L",
+          "value": "Rp 4.400.000"
+        },
+        {
+          "label": "Side Box Cutoff 40L",
+          "value": "Rp 9.250.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Enduro Xplore II/image1.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image1.2.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image2.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 3",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image2.1.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 4",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image3.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 5",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image4.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 6",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image5.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 7",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image6.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 8",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Enduro Xplore II/image7.webp",
+          "alt": "Omegamoto Enduro Xplore II - foto 9",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omex2",
+      "waMessage_id": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Enduro Xplore II (Top Box 38L / Side Box Cutoff 40L).",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Enduro Xplore II.",
+      "order": 12,
+      "visible": true
+    },
+    {
+      "id": "omfog5",
+      "name": "Fogmaster 5 LEDs",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "Low 80W / High 160W, DRL 10W, 6000K, 10-60V DC, IP67, aluminium alloy. Termasuk dimmer, harness, switch, cover.",
+      "description_en": "Low 80W / High 160W, DRL 10W, 6000K, 10-60V DC, IP67, aluminum alloy. Includes dimmer, harness, switch, covers.",
+      "specs": [
+        "160W",
+        "6000K",
+        "IP67"
+      ],
+      "price": "Rp 2.850.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Fogmaster 5 LEDs/image1.png",
+          "alt": "Omegamoto Fogmaster 5 LEDs - foto 1",
+          "width": 241,
+          "height": 169
+        },
+        {
+          "src": "assets/Fogmaster 5 LEDs/image2.png",
+          "alt": "Omegamoto Fogmaster 5 LEDs - foto 2",
+          "width": 254,
+          "height": 168
+        }
+      ],
+      "waKey": "omfog5",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Fogmaster 5 LEDs.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Fogmaster 5 LEDs.",
+      "order": 13,
+      "visible": true
+    },
+    {
+      "id": "ompivot",
+      "name": "Pivot Riser V2",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Full APE Billet T5 6061 Aluminium, full adjustable maju mundur, plug n play 22/28/31,8mm handlebar.",
+      "description_en": "Full APE Billet T5 6061 aluminum, fully adjustable forward/back, plug n play 22/28/31.8mm handlebars.",
+      "specs": [
+        "6061 ALU",
+        "ADJUSTABLE"
+      ],
+      "price": "Rp 650.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Pivot Riser V2/image1.webp",
+          "alt": "Omegamoto Pivot Riser V2 - foto 1",
+          "width": 410,
+          "height": 410
+        },
+        {
+          "src": "assets/Pivot Riser V2/image2.webp",
+          "alt": "Omegamoto Pivot Riser V2 - foto 2",
+          "width": 376,
+          "height": 376
+        }
+      ],
+      "waKey": "ompivot",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Pivot Riser V2.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Pivot Riser V2.",
+      "order": 14,
+      "visible": true
+    },
+    {
+      "id": "omjack",
+      "name": "Pocket Jack Stand",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Alat angkat roda belakang motor besar untuk perawatan, seperti chainlube atau tambal ban. Ada pelindung karet.",
+      "description_en": "Rear wheel lift tool for big bikes for maintenance like chain lube or tire patching. Includes rubber pad.",
+      "specs": [
+        "MAINTENANCE",
+        "RUBBER PAD"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "V1",
+          "value": "Rp 400.000"
+        },
+        {
+          "label": "V2",
+          "value": "Rp 450.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Pocket Jack Stand/image1.webp",
+          "alt": "Omegamoto Pocket Jack Stand - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Pocket Jack Stand/image2.webp",
+          "alt": "Omegamoto Pocket Jack Stand - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Pocket Jack Stand/image3.webp",
+          "alt": "Omegamoto Pocket Jack Stand - foto 3",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omjack",
+      "waMessage_id": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Pocket Jack Stand (V1/V2).",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Pocket Jack Stand.",
+      "order": 15,
+      "visible": true
+    },
+    {
+      "id": "omstrap",
+      "name": "Utility Strap",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Panjang 22 inch (57.6 cm), all-purpose utility strap, quick+secure locking, strong aluminum buckle, strap cap.",
+      "description_en": "22 inch (57.6 cm) all-purpose utility strap, quick+secure locking, strong aluminum buckle, strap cap.",
+      "specs": [
+        "22 INCH",
+        "ALU BUCKLE"
+      ],
+      "price": "Rp 75.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Utility Strap/image1.webp",
+          "alt": "Omegamoto Utility Strap - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Utility Strap/image2.webp",
+          "alt": "Omegamoto Utility Strap - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Utility Strap/image3.webp",
+          "alt": "Omegamoto Utility Strap - foto 3",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Utility Strap/image4.webp",
+          "alt": "Omegamoto Utility Strap - foto 4",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omstrap",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Utility Strap.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Utility Strap.",
+      "order": 16,
+      "visible": true
+    },
+    {
+      "id": "omdxcut",
+      "name": "Dura X Side Box Cutoff",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Side Box Cutoff",
+      "badge": "OMEGAMOTO",
+      "description_id": "Side box cutoff aluminium 2mm, waterproof, quick release 5 detik, Uni-Key, anti collision system. Tersedia 35L/42L.",
+      "description_en": "2mm aluminum cutoff side box, waterproof, 5-second quick release, Uni-Key, anti collision system. Available in 35L/42L.",
+      "specs": [
+        "35L/42L",
+        "ACS",
+        "CUTOFF"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "35L",
+          "value": "Rp 5.600.000"
+        },
+        {
+          "label": "40L",
+          "value": "Rp 5.950.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura X Side Box Cutoff/image1.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 1",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image2.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 2",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image3.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 3",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image4.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 4",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image5.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 5",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image6.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 6",
+          "width": 536,
+          "height": 535
+        },
+        {
+          "src": "assets/Dura X Side Box Cutoff/image7.png",
+          "alt": "Omegamoto Dura X Side Box Cutoff - foto 7",
+          "width": 536,
+          "height": 535
+        }
+      ],
+      "waKey": "omdxcut",
+      "waMessage_id": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura X Side Box Cutoff (35L/40L).",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura X Side Box Cutoff.",
+      "order": 17,
+      "visible": true
+    },
+    {
+      "id": "omdpside",
+      "name": "Dura Pro Side Box",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Side Box",
+      "badge": "OMEGAMOTO",
+      "description_id": "Side box aluminium 2mm, waterproof, quick release 5 detik, Uni-Key, anti collision system. Kapasitas 35L.",
+      "description_en": "2mm aluminum side box, waterproof, 5-second quick release, Uni-Key, anti collision system. 35L capacity.",
+      "specs": [
+        "35L",
+        "ACS",
+        "WATERPROOF"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "35L",
+          "value": "Rp 5.450.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura Pro Side Box/image1.webp",
+          "alt": "Omegamoto Dura Pro Side Box - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura Pro Side Box/image2.webp",
+          "alt": "Omegamoto Dura Pro Side Box - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura Pro Side Box/image3.webp",
+          "alt": "Omegamoto Dura Pro Side Box - foto 3",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omdpside",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Dura Pro Side Box.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura Pro Side Box.",
+      "order": 18,
+      "visible": true
+    },
+    {
+      "id": "omdpcut",
+      "name": "Dura Pro Side Box Cutoff",
+      "category": "pannier",
+      "categoryLabel": "Pannier / Side Box Cutoff",
+      "badge": "OMEGAMOTO",
+      "description_id": "Side box cutoff aluminium 2mm, waterproof, quick release 5 detik, Uni-Key, anti collision system. Kapasitas 35L.",
+      "description_en": "2mm aluminum cutoff side box, waterproof, 5-second quick release, Uni-Key, anti collision system. 35L capacity.",
+      "specs": [
+        "35L",
+        "ACS",
+        "CUTOFF"
+      ],
+      "price": "",
+      "priceRows": [
+        {
+          "label": "35L",
+          "value": "Rp 5.950.000"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/Dura Pro Side Box Cutoff/image1.webp",
+          "alt": "Omegamoto Dura Pro Side Box Cutoff - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura Pro Side Box Cutoff/image2.webp",
+          "alt": "Omegamoto Dura Pro Side Box Cutoff - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura Pro Side Box Cutoff/image3.webp",
+          "alt": "Omegamoto Dura Pro Side Box Cutoff - foto 3",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Dura Pro Side Box Cutoff/image4.webp",
+          "alt": "Omegamoto Dura Pro Side Box Cutoff - foto 4",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omdpcut",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Dura Pro Side Box Cutoff.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Dura Pro Side Box Cutoff.",
+      "order": 19,
+      "visible": true
+    },
+    {
+      "id": "omfog7",
+      "name": "Fogmaster 7 LEDs",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "TIR projector lens, beam hingga 450m, lebar 30m, DRL, housing 6063 aluminium, IP68, lifespan 50.000 jam.",
+      "description_en": "TIR projector lens, beam up to 450m, 30m width, DRL, 6063 aluminum housing, IP68, 50,000-hour lifespan.",
+      "specs": [
+        "450M",
+        "IP68",
+        "DRL"
+      ],
+      "price": "Rp 2.900.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Fogmaster 7 LEDs/image1.png",
+          "alt": "Omegamoto Fogmaster 7 LEDs - foto 1",
+          "width": 348,
+          "height": 348
+        }
+      ],
+      "waKey": "omfog7",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Fogmaster 7 LEDs.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Fogmaster 7 LEDs.",
+      "order": 20,
+      "visible": true
+    },
+    {
+      "id": "omfog8",
+      "name": "Fogmaster II 8 LEDs",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "Low 80W / High 160W, DRL 10W, 6000K, 10-60V DC, IP67, aluminium alloy. Termasuk dimmer, harness, switch, cover.",
+      "description_en": "Low 80W / High 160W, DRL 10W, 6000K, 10-60V DC, IP67, aluminum alloy. Includes dimmer, harness, switch, covers.",
+      "specs": [
+        "160W",
+        "6000K",
+        "IP67"
+      ],
+      "price": "Rp 4.850.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Fogmaster II 8 LEDs/images1.jpg",
+          "alt": "Omegamoto Fogmaster II 8 LEDs - foto 1",
+          "width": 335,
+          "height": 597
+        },
+        {
+          "src": "assets/Fogmaster II 8 LEDs/images2.jpg",
+          "alt": "Omegamoto Fogmaster II 8 LEDs - foto 2",
+          "width": 335,
+          "height": 597
+        }
+      ],
+      "waKey": "omfog8",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Fogmaster II 8 LEDs.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Fogmaster II 8 LEDs.",
+      "order": 21,
+      "visible": true
+    },
+    {
+      "id": "omr30",
+      "name": "Spotlight R30",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "30W (rata-rata 27W), 3 LED Osram USA, diameter 60mm, body CNC, 12V. Wiring OM002 standby/flashing.",
+      "description_en": "30W (avg 27W), 3 Osram USA LEDs, 60mm diameter, CNC body, 12V. OM002 standby/flashing wiring.",
+      "specs": [
+        "30W",
+        "OSRAM",
+        "60MM"
+      ],
+      "price": "Rp 3.150.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Spotlight R30/image1.jpg",
+          "alt": "Omegamoto Spotlight R30 - foto 1",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "src": "assets/Spotlight R30/image2.jpg",
+          "alt": "Omegamoto Spotlight R30 - foto 2",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "waKey": "omr30",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Spotlight R30.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Spotlight R30.",
+      "order": 22,
+      "visible": true
+    },
+    {
+      "id": "omr60",
+      "name": "Spotlight R60",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "60W, 6000+ lumen/lampu, diameter 90mm, body die-cast. OM007 dimmer/strobo/pass beam/horn, bracket OMB02.",
+      "description_en": "60W, 6,000+ lumens/light, 90mm diameter, die-cast body. OM007 dimmer/strobe/pass beam/horn, OMB02 bracket.",
+      "specs": [
+        "60W",
+        "6000+ LM",
+        "90MM"
+      ],
+      "price": "Rp 4.550.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Spotlight R60/image1.webp",
+          "alt": "Omegamoto Spotlight R60 - foto 1",
+          "width": 410,
+          "height": 410
+        },
+        {
+          "src": "assets/Spotlight R60/image2.webp",
+          "alt": "Omegamoto Spotlight R60 - foto 2",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omr60",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Spotlight R60.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Spotlight R60.",
+      "order": 23,
+      "visible": true
+    },
+    {
+      "id": "omr70",
+      "name": "Spotlight R70",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "70W, 7 LED Osram USA, 10000+ lumen/lampu, diameter 110mm, body CNC. Wiring OM007, adjustable bracket OMB02.",
+      "description_en": "70W, 7 Osram USA LEDs, 10,000+ lumens/light, 110mm diameter, CNC body. OM007 wiring, OMB02 adjustable bracket.",
+      "specs": [
+        "70W",
+        "10000+ LM",
+        "OSRAM"
+      ],
+      "price": "Rp 6.100.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Spotlight R70/image2.png",
+          "alt": "Omegamoto Spotlight R70 - foto 1",
+          "width": 321,
+          "height": 434
+        },
+        {
+          "src": "assets/Spotlight R70/image1.png",
+          "alt": "Omegamoto Spotlight R70 - foto 2",
+          "width": 397,
+          "height": 317
+        }
+      ],
+      "waKey": "omr70",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Spotlight R70.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Spotlight R70.",
+      "order": 24,
+      "visible": true
+    },
+    {
+      "id": "omx40",
+      "name": "Spotlight X40",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "40W (rata-rata 38W), 4 LED Osram USA, 4500+ lumen/lampu, body CNC. Dimmer/strobo/pass beam/horn, 12-15V.",
+      "description_en": "40W (avg 38W), 4 Osram USA LEDs, 4,500+ lumens/light, CNC body. Dimmer/strobe/pass beam/horn, 12-15V.",
+      "specs": [
+        "40W",
+        "4500+ LM",
+        "OSRAM"
+      ],
+      "price": "Rp 3.500.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Spotlight X40/image1.webp",
+          "alt": "Omegamoto Spotlight X40 - foto 1",
+          "width": 422,
+          "height": 422
+        },
+        {
+          "src": "assets/Spotlight X40/image2.webp",
+          "alt": "Omegamoto Spotlight X40 - foto 2",
+          "width": 428,
+          "height": 428
+        }
+      ],
+      "waKey": "omx40",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Spotlight X40.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Spotlight X40.",
+      "order": 25,
+      "visible": true
+    },
+    {
+      "id": "omx70",
+      "name": "Spotlight X70",
+      "category": "lights",
+      "categoryLabel": "Lights",
+      "badge": "OMEGAMOTO",
+      "description_id": "70W (rata-rata 68W), 7 LED Osram USA, 7500+ lumen/lampu, diameter 110mm, body CNC. OM007, bracket OMB02.",
+      "description_en": "70W (avg 68W), 7 Osram USA LEDs, 7,500+ lumens/light, 110mm diameter, CNC body. OM007, OMB02 bracket.",
+      "specs": [
+        "70W",
+        "7500+ LM",
+        "110MM"
+      ],
+      "price": "Rp 6.250.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Spotlight X70/image1.png",
+          "alt": "Omegamoto Spotlight X70 - foto 1",
+          "width": 598,
+          "height": 596
+        },
+        {
+          "src": "assets/Spotlight X70/image2.jpg",
+          "alt": "Omegamoto Spotlight X70 - foto 2",
+          "width": 441,
+          "height": 441
+        }
+      ],
+      "waKey": "omx70",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Spotlight X70.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Spotlight X70.",
+      "order": 26,
+      "visible": true
+    },
+    {
+      "id": "ompivot1",
+      "name": "Pivot Riser",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Full APE Billet T5 6061 Aluminium, adjustable maju mundur, plug n play 22/28/31,8mm. Warna Black/Silver/Blue/Yellow/Red/Green.",
+      "description_en": "Full APE Billet T5 6061 aluminum, adjustable forward/back, plug n play 22/28/31.8mm. Colors: Black/Silver/Blue/Yellow/Red/Green.",
+      "specs": [
+        "6061 ALU",
+        "6 COLORS"
+      ],
+      "price": "Rp 650.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Pivot Riser/image1.webp",
+          "alt": "Omegamoto Pivot Riser - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Pivot Riser/image2.webp",
+          "alt": "Omegamoto Pivot Riser - foto 2",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "ompivot1",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Pivot Riser.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Pivot Riser.",
+      "order": 27,
+      "visible": true
+    },
+    {
+      "id": "omcanbus",
+      "name": "Can Bus BMW",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Kabel set relay untuk BMW, plug and play, kontrol lampu via switch motor. Support BMW 750/850/1200/1250.",
+      "description_en": "Relay cable set for BMW, plug and play, control lights via bike switch. Supports BMW 750/850/1200/1250.",
+      "specs": [
+        "BMW",
+        "PLUG&PLAY"
+      ],
+      "price": "Rp 2.250.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Can Bus BMW/image1.webp",
+          "alt": "Omegamoto Can Bus BMW - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Can Bus BMW/image2.webp",
+          "alt": "Omegamoto Can Bus BMW - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Can Bus BMW/image3.webp",
+          "alt": "Omegamoto Can Bus BMW - foto 3",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Can Bus BMW/image4.webp",
+          "alt": "Omegamoto Can Bus BMW - foto 4",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "omcanbus",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Can Bus BMW.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Can Bus BMW.",
+      "order": 28,
+      "visible": true
+    },
+    {
+      "id": "ombracket",
+      "name": "Bracket Lampu Clamp Crashbar",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "badge": "OMEGAMOTO",
+      "description_id": "Bracket lampu clamp crashbar untuk motor gede, tanpa modifikasi permanen. Material logam kokoh, finishing presisi.",
+      "description_en": "Clamp crashbar lamp bracket for big bikes, no permanent modification. Solid metal, precision finish.",
+      "specs": [
+        "CLAMP",
+        "NO DRILL"
+      ],
+      "price": "Rp 100.000",
+      "priceRows": [],
+      "images": [
+        {
+          "src": "assets/Bracket Lampu Clamp Crashbar/image1.webp",
+          "alt": "Omegamoto Bracket Lampu Clamp Crashbar - foto 1",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Bracket Lampu Clamp Crashbar/image2.webp",
+          "alt": "Omegamoto Bracket Lampu Clamp Crashbar - foto 2",
+          "width": 450,
+          "height": 450
+        },
+        {
+          "src": "assets/Bracket Lampu Clamp Crashbar/image3.webp",
+          "alt": "Omegamoto Bracket Lampu Clamp Crashbar - foto 3",
+          "width": 450,
+          "height": 450
+        }
+      ],
+      "waKey": "ombracket",
+      "waMessage_id": "Halo Yogas Bikershop, saya ingin tanya Omegamoto Bracket Lampu Clamp Crashbar.",
+      "waMessage_en": "Hi Yogas Bikershop, I would like to ask about the Omegamoto Clamp Crashbar Lamp Bracket.",
+      "order": 29,
+      "visible": true
+    }
+  ]
+}

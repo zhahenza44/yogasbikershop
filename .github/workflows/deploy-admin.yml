@@ -29,6 +29,8 @@ jobs:
           node-version: "22"
 
       - name: Build admin
+        env:
+          ADMIN_URL: https://admin.yogasbikershop.com
         run: npm run build:admin
 
       - name: Deploy to Netlify

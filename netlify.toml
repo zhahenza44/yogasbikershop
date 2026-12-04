@@ -3,7 +3,8 @@
   publish = "admin-dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
+  ADMIN_URL = "https://admin.yogasbikershop.com"
 
 [[redirects]]
   from = "/admin"
